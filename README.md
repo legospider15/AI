@@ -1,2 +1,2 @@
 # AI
-How is AI changing what we do?
+How is AI changing programming?
