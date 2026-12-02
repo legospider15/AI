@@ -46,6 +46,6 @@ input.addEventListener("keydown", (event) => {
     if (event.key === "Enter") {
         event.preventDefault();
 
-        window.location.href = "accounts/" + files.get(input.value)
+        window.location.href = files.has(input.value) ? "accounts/" +  files.get(input.value) : "404.html"
     }
 })
