@@ -1,7 +1,7 @@
 # How to contribute
 
 This website is for everyones feelings about AI, wether they are good or bad, wether you
-program or paint.
+program or paint. You can say "I love AI and use it for everything." This isn't "hateAI.com"!
 
 ## Step 1: Fork the repo
 
