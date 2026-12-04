@@ -49,6 +49,10 @@ Again, replace `YOUR_NAME`, and also replace
 </p>
 ```
 
+# OR
+
+You can rename TEMPLATE.html and change the code in it.
+
 with what you think about AI. **Do not** change the CSS or JavaScript. You can do whatever funky stuff with HTML that you
 want, to an extent.
 
