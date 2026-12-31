@@ -1,6 +1,7 @@
 const files = new Map([
     ["legospider15", "legospider15.html"],
-    ["Breck Yunits", "breck.html"]
+    ["Breck Yunits", "breck.html"],
+    ["Xavier Guarnera", "xavier.html"]
 ])
 
 const options = [...files.keys()]
@@ -8,15 +9,10 @@ const options = [...files.keys()]
 const input = document.getElementById("search")
 const suggestions = document.getElementById("suggestions")
 
-input.addEventListener("input", () => {
+function do_input() {
     const query = input.value.trim().toLowerCase();
 
-    suggestions.replaceChildren();
-
-    if (!query) {
-        suggestions.hidden = true;
-        return;
-    }
+    suggestions.replaceChildren()
 
     const matches = options.filter(option =>
         option.toLowerCase().includes(query)
@@ -28,20 +24,23 @@ input.addEventListener("input", () => {
     }
 
     for (const match of matches) {
-        const item = document.createElement("li");
-        item.textContent = match;
+        const item = document.createElement("li")
+        item.textContent = match
 
-      item.addEventListener("mousedown", () => {
-            input.value = match;
-            suggestions.hidden = true;
+       item.addEventListener("mousedown", () => {
+            window.location.href = files.has(match) ? "accounts/" +  files.get(match) : "404.html"
+            suggestions.hidden = true
         })
 
-        suggestions.appendChild(item);
+        suggestions.appendChild(item)
     }
 
-    suggestions.hidden = false;
-})
+    suggestions.hidden = false
+}
 
+input.addEventListener("input", () => {
+    do_input()
+})
 
 input.addEventListener("keydown", (event) => {
     if (event.key === "Enter") {
@@ -50,3 +49,5 @@ input.addEventListener("keydown", (event) => {
         window.location.href = files.has(input.value) ? "accounts/" +  files.get(input.value) : "404.html"
     }
 })
+
+do_input()
