@@ -1,7 +1,8 @@
 const files = new Map([
     ["legospider15", "legospider15.html"],
     ["Breck Yunits", "breck.html"],
-    ["Xavier Guarnera", "xavier.html"]
+    ["Xavier Guarnera", "xavier.html"],
+    ["Felix Guarnera", "felix.html"],
 ])
 
 const options = [...files.keys()]
