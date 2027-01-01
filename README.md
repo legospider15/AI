@@ -1,2 +1,2 @@
 # AI
-How is AI changing programming?
+What are your thoughts on AI?
